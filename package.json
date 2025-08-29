@@ -7,6 +7,10 @@
     "@testing-library/jest-dom": "^4.2.4",
     "@testing-library/react": "^9.5.0",
     "@testing-library/user-event": "^7.2.1",
+    "@types/node": "^20.2.1",
+    "@types/react": "^16.14.41",
+    "@types/react-dom": "^18.2.4",
+    "@types/websocket": "^1.0.5",
     "aos": "^2.3.4",
     "bootstrap": "^4.5.2",
     "env-cmd": "^10.1.0",
@@ -18,7 +22,8 @@
     "react-router-hash-link": "^2.2.0",
     "react-scripts": "^3.4.3",
     "react-scroll": "^1.8.1",
-    "styled-components": "^5.2.0"
+    "styled-components": "^5.2.0",
+    "typescript": "^5.0.4"
   },
   "scripts": {
     "start": "react-scripts start",
